@@ -1,0 +1,663 @@
+{
+  "files": [
+    {
+      "file": "analysis_engine.py",
+      "physical": 52,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 46,
+      "test": false
+    },
+    {
+      "file": "approvals.py",
+      "physical": 28,
+      "blank": 8,
+      "python_comment_only": 0,
+      "estimated_code": 20,
+      "test": false
+    },
+    {
+      "file": "audit.py",
+      "physical": 18,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 14,
+      "test": false
+    },
+    {
+      "file": "compiler.py",
+      "physical": 47,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 45,
+      "test": false
+    },
+    {
+      "file": "critical_path.py",
+      "physical": 41,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 39,
+      "test": false
+    },
+    {
+      "file": "diagnostics.py",
+      "physical": 19,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 17,
+      "test": false
+    },
+    {
+      "file": "drift.py",
+      "physical": 19,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 17,
+      "test": false
+    },
+    {
+      "file": "execution_queue.py",
+      "physical": 40,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 38,
+      "test": false
+    },
+    {
+      "file": "identity.py",
+      "physical": 36,
+      "blank": 10,
+      "python_comment_only": 0,
+      "estimated_code": 26,
+      "test": false
+    },
+    {
+      "file": "language.py",
+      "physical": 129,
+      "blank": 13,
+      "python_comment_only": 0,
+      "estimated_code": 116,
+      "test": false
+    },
+    {
+      "file": "loc_report.py",
+      "physical": 26,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 22,
+      "test": false
+    },
+    {
+      "file": "maintenance.py",
+      "physical": 41,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 39,
+      "test": false
+    },
+    {
+      "file": "network_policy.py",
+      "physical": 39,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 35,
+      "test": false
+    },
+    {
+      "file": "platform_core/__init__.py",
+      "physical": 0,
+      "blank": 0,
+      "python_comment_only": 0,
+      "estimated_code": 0,
+      "test": false
+    },
+    {
+      "file": "platform_core/account_directory.py",
+      "physical": 18,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 16,
+      "test": false
+    },
+    {
+      "file": "platform_core/account_sessions.py",
+      "physical": 42,
+      "blank": 8,
+      "python_comment_only": 0,
+      "estimated_code": 34,
+      "test": false
+    },
+    {
+      "file": "platform_core/account_status.py",
+      "physical": 21,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 19,
+      "test": false
+    },
+    {
+      "file": "platform_core/admin_roles.py",
+      "physical": 21,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 19,
+      "test": false
+    },
+    {
+      "file": "platform_core/api.py",
+      "physical": 373,
+      "blank": 70,
+      "python_comment_only": 3,
+      "estimated_code": 300,
+      "test": false
+    },
+    {
+      "file": "platform_core/enrollment_limits.py",
+      "physical": 18,
+      "blank": 3,
+      "python_comment_only": 0,
+      "estimated_code": 15,
+      "test": false
+    },
+    {
+      "file": "platform_core/events.py",
+      "physical": 31,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 26,
+      "test": false
+    },
+    {
+      "file": "platform_core/health.py",
+      "physical": 16,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 14,
+      "test": false
+    },
+    {
+      "file": "platform_core/key_store.py",
+      "physical": 55,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 50,
+      "test": false
+    },
+    {
+      "file": "platform_core/ownership.py",
+      "physical": 31,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 29,
+      "test": false
+    },
+    {
+      "file": "platform_core/password_change.py",
+      "physical": 22,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 20,
+      "test": false
+    },
+    {
+      "file": "platform_core/projects.py",
+      "physical": 106,
+      "blank": 16,
+      "python_comment_only": 0,
+      "estimated_code": 90,
+      "test": false
+    },
+    {
+      "file": "platform_core/recovery_codes.py",
+      "physical": 41,
+      "blank": 4,
+      "python_comment_only": 2,
+      "estimated_code": 35,
+      "test": false
+    },
+    {
+      "file": "platform_core/recovery_inventory.py",
+      "physical": 22,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 18,
+      "test": false
+    },
+    {
+      "file": "platform_core/recovery_limits.py",
+      "physical": 24,
+      "blank": 7,
+      "python_comment_only": 0,
+      "estimated_code": 17,
+      "test": false
+    },
+    {
+      "file": "platform_core/request_limits.py",
+      "physical": 50,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 44,
+      "test": false
+    },
+    {
+      "file": "platform_core/secret_vault.py",
+      "physical": 45,
+      "blank": 7,
+      "python_comment_only": 0,
+      "estimated_code": 38,
+      "test": false
+    },
+    {
+      "file": "platform_core/security.py",
+      "physical": 77,
+      "blank": 10,
+      "python_comment_only": 0,
+      "estimated_code": 67,
+      "test": false
+    },
+    {
+      "file": "platform_core/startup_vault.py",
+      "physical": 16,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 14,
+      "test": false
+    },
+    {
+      "file": "platform_core/store.py",
+      "physical": 110,
+      "blank": 10,
+      "python_comment_only": 1,
+      "estimated_code": 99,
+      "test": false
+    },
+    {
+      "file": "platform_core/templates.py",
+      "physical": 23,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 19,
+      "test": false
+    },
+    {
+      "file": "platform_core/test_api.py",
+      "physical": 341,
+      "blank": 30,
+      "python_comment_only": 0,
+      "estimated_code": 311,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_authenticator_api.py",
+      "physical": 93,
+      "blank": 9,
+      "python_comment_only": 0,
+      "estimated_code": 84,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_events.py",
+      "physical": 43,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 38,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_health.py",
+      "physical": 34,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 29,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_key_store.py",
+      "physical": 53,
+      "blank": 9,
+      "python_comment_only": 0,
+      "estimated_code": 44,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_migrations.py",
+      "physical": 47,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 41,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_platform.py",
+      "physical": 79,
+      "blank": 8,
+      "python_comment_only": 0,
+      "estimated_code": 71,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_recovery_codes.py",
+      "physical": 33,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 29,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_recovery_inventory.py",
+      "physical": 23,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 19,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_recovery_limits.py",
+      "physical": 33,
+      "blank": 4,
+      "python_comment_only": 0,
+      "estimated_code": 29,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_request_limits.py",
+      "physical": 31,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 25,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_secret_vault.py",
+      "physical": 41,
+      "blank": 7,
+      "python_comment_only": 0,
+      "estimated_code": 34,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_startup_vault.py",
+      "physical": 40,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 35,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_totp.py",
+      "physical": 28,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 23,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_totp_enrollment.py",
+      "physical": 46,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 41,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_totp_login.py",
+      "physical": 37,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 32,
+      "test": true
+    },
+    {
+      "file": "platform_core/test_workspace_events.py",
+      "physical": 133,
+      "blank": 13,
+      "python_comment_only": 0,
+      "estimated_code": 120,
+      "test": true
+    },
+    {
+      "file": "platform_core/totp.py",
+      "physical": 32,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 26,
+      "test": false
+    },
+    {
+      "file": "platform_core/totp_enrollment.py",
+      "physical": 42,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 36,
+      "test": false
+    },
+    {
+      "file": "platform_core/workspace_history.py",
+      "physical": 23,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 21,
+      "test": false
+    },
+    {
+      "file": "reconciliation.py",
+      "physical": 10,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 8,
+      "test": false
+    },
+    {
+      "file": "recovery.py",
+      "physical": 57,
+      "blank": 8,
+      "python_comment_only": 0,
+      "estimated_code": 49,
+      "test": false
+    },
+    {
+      "file": "resilience.py",
+      "physical": 35,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 33,
+      "test": false
+    },
+    {
+      "file": "revision_tools.py",
+      "physical": 32,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 26,
+      "test": false
+    },
+    {
+      "file": "router.py",
+      "physical": 5,
+      "blank": 1,
+      "python_comment_only": 0,
+      "estimated_code": 4,
+      "test": false
+    },
+    {
+      "file": "run.py",
+      "physical": 169,
+      "blank": 1,
+      "python_comment_only": 0,
+      "estimated_code": 168,
+      "test": false
+    },
+    {
+      "file": "runtime.py",
+      "physical": 9,
+      "blank": 1,
+      "python_comment_only": 1,
+      "estimated_code": 7,
+      "test": false
+    },
+    {
+      "file": "scheduling.py",
+      "physical": 30,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 28,
+      "test": false
+    },
+    {
+      "file": "static/app.js",
+      "physical": 205,
+      "blank": 7,
+      "python_comment_only": 0,
+      "estimated_code": 198,
+      "test": false
+    },
+    {
+      "file": "static/index.html",
+      "physical": 16,
+      "blank": 0,
+      "python_comment_only": 0,
+      "estimated_code": 16,
+      "test": false
+    },
+    {
+      "file": "static/style.css",
+      "physical": 1,
+      "blank": 0,
+      "python_comment_only": 0,
+      "estimated_code": 1,
+      "test": false
+    },
+    {
+      "file": "test_analysis.py",
+      "physical": 31,
+      "blank": 8,
+      "python_comment_only": 0,
+      "estimated_code": 23,
+      "test": true
+    },
+    {
+      "file": "test_critical_path.py",
+      "physical": 26,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 20,
+      "test": true
+    },
+    {
+      "file": "test_drift.py",
+      "physical": 20,
+      "blank": 5,
+      "python_comment_only": 0,
+      "estimated_code": 15,
+      "test": true
+    },
+    {
+      "file": "test_execution_queue.py",
+      "physical": 29,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 23,
+      "test": true
+    },
+    {
+      "file": "test_extensions.py",
+      "physical": 44,
+      "blank": 7,
+      "python_comment_only": 0,
+      "estimated_code": 37,
+      "test": true
+    },
+    {
+      "file": "test_maintenance.py",
+      "physical": 28,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 22,
+      "test": true
+    },
+    {
+      "file": "test_modules.py",
+      "physical": 20,
+      "blank": 1,
+      "python_comment_only": 0,
+      "estimated_code": 19,
+      "test": true
+    },
+    {
+      "file": "test_recovery.py",
+      "physical": 35,
+      "blank": 7,
+      "python_comment_only": 0,
+      "estimated_code": 28,
+      "test": true
+    },
+    {
+      "file": "test_resilience.py",
+      "physical": 28,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 22,
+      "test": true
+    },
+    {
+      "file": "test_run.py",
+      "physical": 12,
+      "blank": 0,
+      "python_comment_only": 0,
+      "estimated_code": 12,
+      "test": true
+    },
+    {
+      "file": "test_security.py",
+      "physical": 36,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 30,
+      "test": true
+    },
+    {
+      "file": "test_v8.py",
+      "physical": 83,
+      "blank": 18,
+      "python_comment_only": 0,
+      "estimated_code": 65,
+      "test": true
+    },
+    {
+      "file": "test_workspace.py",
+      "physical": 40,
+      "blank": 8,
+      "python_comment_only": 0,
+      "estimated_code": 32,
+      "test": true
+    },
+    {
+      "file": "throttling.py",
+      "physical": 23,
+      "blank": 6,
+      "python_comment_only": 0,
+      "estimated_code": 17,
+      "test": false
+    },
+    {
+      "file": "topology.py",
+      "physical": 24,
+      "blank": 2,
+      "python_comment_only": 0,
+      "estimated_code": 22,
+      "test": false
+    },
+    {
+      "file": "workspace.py",
+      "physical": 88,
+      "blank": 14,
+      "python_comment_only": 0,
+      "estimated_code": 74,
+      "test": false
+    }
+  ],
+  "physical": 4065,
+  "estimated_production": 2191,
+  "estimated_tests": 1353
+}
